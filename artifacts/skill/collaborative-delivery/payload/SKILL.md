@@ -25,7 +25,8 @@ description: Use when collaborating on software product discovery, architecture,
 
 - Break multi-step work into explicit tasks with dependencies, acceptance criteria, risks, and quality gates.
 - Derive implementation tasks from approved product and technical design documents.
-- Maintain a durable progress record and update it with evidence as work advances.
+- Maintain `PROGRESS.md` as the durable execution record; update it with evidence, completed work, blockers, and the next actionable task as work advances.
+- Use GitHub Issues for scoped discussion, decisions, follow-up work, and delivery tracking when the repository uses GitHub; link issues to the plan and `PROGRESS.md` rather than duplicating or silently diverging status.
 - Keep the backlog, delivery tracker, and issue system aligned, with one clearly defined source of truth for status and discussion.
 - Do not claim completion without concrete evidence.
 
