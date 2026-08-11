@@ -17,8 +17,8 @@ manifest and canonical artifact packages.
 
 ## Current status
 
-No installable AART artifact is published yet. The first approved skill will establish the native
-source manifest and the canonical layout; do not add a parallel legacy catalog layout.
+`collaborative-delivery@1.0.0` is the first installable artifact. This repository is now an
+AART-native source; do not add a parallel legacy catalog layout.
 
 ## Canonical layout
 
@@ -45,3 +45,8 @@ AGENTS.md
 3. Validate it as an AART native source.
 4. Add a pinned native reference or reviewed import in the target registry.
 5. Regenerate registry outputs and pass the registry quality gates.
+
+## Goals for Codex
+
+[GOALS.md](GOALS.md) contains copyable goals for recurring Codex work. It is an authoring aid,
+not an installable artifact.

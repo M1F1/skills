@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "type": "skill",
+  "name": "collaborative-delivery",
+  "version": "1.0.0",
+  "summary": "Deliver software changes through explicit design, TDD, DDD, and quality gates.",
+  "payload": {
+    "root": "payload",
+    "format": "aart-skill-v1"
+  },
+  "compatibility": {
+    "profiles": ["claude", "opencode", "tabnine", "vibe"],
+    "platforms": ["darwin", "linux"]
+  },
+  "install": {
+    "scopes": ["project", "user"],
+    "modes": ["copy", "symlink"],
+    "effects": ["copy-tree"]
+  },
+  "authors": ["M1F1"],
+  "homepage": "https://github.com/M1F1/skills"
+}

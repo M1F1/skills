@@ -1,0 +1,4 @@
+interface:
+  display_name: "Collaborative Delivery"
+  short_description: "Evidence-based software delivery workflow"
+  default_prompt: "Use $collaborative-delivery to plan and deliver this software change."
